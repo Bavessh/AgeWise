@@ -1,0 +1,8 @@
+{
+  "name": "AgeWise",
+  "description": "A smart age calculator featuring in-depth life analytics, a beautiful shareable age card, and secure Google authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
